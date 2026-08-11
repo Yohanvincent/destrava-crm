@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRM — DESTRAVA.IA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">DESTRAVA<span>.IA</span></div>
+    <p class="subtitle">CRM de Alunos</p>
+  </header>
+
+  <main>
+
+    <!-- Formulário de cadastro -->
+    <section class="card" id="section-form">
+      <h2>Cadastrar Aluno</h2>
+      <form id="form-aluno">
+        <div class="form-grid">
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Nome completo" required />
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="email@exemplo.com" required />
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" placeholder="(11) 99999-9999" />
+          </div>
+          <div class="field">
+            <label for="interesse">Interesse</label>
+            <select id="interesse" required>
+              <option value="" disabled selected>Selecione...</option>
+              <option value="Imersão Presencial">Imersão Presencial</option>
+              <option value="Curso Avançado">Curso Avançado</option>
+              <option value="B2B / Empresas">B2B / Empresas</option>
+              <option value="Outros">Outros</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">Cadastrar Aluno</button>
+      </form>
+    </section>
+
+    <!-- Lista de alunos -->
+    <section class="card" id="section-lista">
+      <div class="lista-header">
+        <h2>Alunos Cadastrados <span id="contador" class="badge">0</span></h2>
+        <div class="filtro-wrap">
+          <label for="filtro">Filtrar por interesse:</label>
+          <select id="filtro">
+            <option value="todos">Todos</option>
+            <option value="Imersão Presencial">Imersão Presencial</option>
+            <option value="Curso Avançado">Curso Avançado</option>
+            <option value="B2B / Empresas">B2B / Empresas</option>
+            <option value="Outros">Outros</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="lista-alunos">
+        <p class="empty-state">Nenhum aluno cadastrado ainda.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
